@@ -1,3 +1,3 @@
-[[__English__|English]]
+[[English|English]]
 
-[[__Deutsch__|Deutsch]]
+[[Deutsch|Deutsch]]
