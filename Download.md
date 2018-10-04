@@ -1,5 +1,5 @@
 ## Link
-[Download yW2OO v1.0.0](https://github.com/peter88213/yW2OO/releases/download/v1.0.0/yW2OOv1.0.0.exe)
+[Download yW2OO v1.1.0](https://github.com/peter88213/yW2OO/releases/download/v1.1.0/yW2OOv1.1.0.zip)
 
 ## What you get
 
@@ -13,13 +13,22 @@ The yW2OO Software comes as a self-extracting zipfile containing:
 * `LICENSE.txt`: Terms and conditions.
 
 
-## Installation
+## How to install
 
-1. Run the self-extracting zipfile `yW2OOv1.0.0.exe` (double click) and choose a folder within your user profile (e.g. `My documents`). A folder `yW2OO_Installation_files` will automatically be created for all content.
+1. Unzip `yW2OOv1.1.0.zip` within your user profile (e.g. to `My documents`).
 
-2. Move into the `yW2OO_Installation_files` folder and run `Install.bat` (double click). This will copy all needed files to the right place and start Office's Extension Manager. Confirm the installation of the extension `yW2OO.oxt` and close the Extension Manager window.
+2. Move into the `yW2OO_Installation_files` folder and run `Install.bat` (double click). This will copy all needed files to the right place and start Office's Extension Manager. If the Extension Manager is covered by an Office window, just minimize it. Confirm the installation of the extension `yW2OO.oxt` and exit OpenOffice.
 
 3. Now you should see a newly generated file `writer.bat`. Copy this file into the `Export` subfolder of your yWriter project (_Do not move!_ -- you might need a copy for every yWriter project).
+
+
+## How to deinstall
+
+1. Move into the `yW2OO_Installation_files` folder and run `Uninstall.bat` (double click). This will remove the extra folder `yW2OO` in your OpenOffice user profile.
+
+2. You will be asked if the Template shall be deleted. If you want to keep it, answer "N".
+
+3. Now run OpenOffice and call the Extension Manager. Remove the extension `yW2OO2`.
 
 
 ## Usage
