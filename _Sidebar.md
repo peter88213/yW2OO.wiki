@@ -1,3 +1,4 @@
-[[English|Home]]
+__[[English|Home]]__
+* [[Download|Download]]
 
 [[Deutsch|Deutsch]]
