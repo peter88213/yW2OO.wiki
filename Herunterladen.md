@@ -20,7 +20,7 @@ Die yW2OO Software kommt als selbstentpackendes ZIP-Archiv und umfasst:
 
 2. Öffnen Sie den Ordner `yW2OO_Installation_files` und führen Sie `Install.bat` aus (Doppelklick). Dadurch werden alle Programmdateien an den richtigen Ort kopiert und es wird der Extension Manager von OpenOffice gestartet. Bestätigen Sie die Installation der Erweiterung `yW2OO.oxt` und schließen Sie das Fenster des Extension Managers.
 
-3. Nun sollten Sie die neu erzeugte Datei `writer.bat` sehen. Kopieren Sie diese Datei in den `Export`-Unterordner Ihres yWriter-Projekts (_Nicht verschieben_ -- Sie brauchen je eine Kopie von "witer.bat" für jedes einzelne yWriter-Projekt).
+3. Nun sollten Sie die neu erzeugte Datei `writer.bat` sehen. Kopieren Sie diese Datei in den `Export`-Unterordner Ihres yWriter-Projekts (_Nicht verschieben!_ -- Sie brauchen je eine Kopie von "witer.bat" für jedes einzelne yWriter-Projekt).
 
 
 ## Benutzung

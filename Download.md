@@ -3,13 +3,13 @@
 
 ## What you get
 
-The yW2OO Software comes as self-extracting zipfile containing:
+The yW2OO Software comes as a self-extracting zipfile containing:
 * `README.txt`: Short description of the software package (English language).
 * `LIESMICH.txt`: Short description of the software package (German language).
 * `Install.bat`: Installation file to put everything at the right place.
 * `yW2OO.py`: A script to be executed automatically before opening the HTML file in OpenOffice Writer.
-* `yW2OO.oxt`: OpenOffice extension containing a required Macro library 
-* `Manuscript.ott`: Document template for optional use
+* `yW2OO.oxt`: OpenOffice extension containing a required macro library.
+* `Manuscript.ott`: Document template for optional use.
 * `LICENSE.txt`: Terms and conditions.
 
 
@@ -19,7 +19,7 @@ The yW2OO Software comes as self-extracting zipfile containing:
 
 2. Move into the `yW2OO_Installation_files` folder and run `Install.bat` (double click). This will copy all needed files to the right place and start Office's Extension Manager. Confirm the installation of the extension `yW2OO.oxt` and close the Extension Manager window.
 
-3. Now you should see a newly generated file `writer.bat`. Copy this file into the `Export` subfolder of your yWriter project (_Do not move_ -- you might need a copy for every yWriter project).
+3. Now you should see a newly generated file `writer.bat`. Copy this file into the `Export` subfolder of your yWriter project (_Do not move!_ -- you might need a copy for every yWriter project).
 
 
 ## Usage
