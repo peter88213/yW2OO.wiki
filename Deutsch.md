@@ -11,22 +11,22 @@ HTML-Export von yWriter in ein sauberes OpenOffice Writer-Dokument wandeln, um D
 
 ## Merkmale
 
-* Automatische Installation: Entpacken Sie die Installationsdateien irgendwo in Ihrem Benutzerbereich und starten Sie "install.bat".
-* Leicht zu benutzen: Kopieren Sie einfach "writer.bat" in Ihren yWriter Export-Ordner und führen Sie sie dort aus.
+* Automatische Installation: Entpacken Sie die Installationsdateien irgendwo in Ihrem Benutzerbereich und starten Sie `install.bat`.
+* Leicht zu benutzen: Kopieren Sie einfach `writer.bat` in Ihren yWriter Export-Ordner und führen Sie sie dort aus.
 * Eine Dokumentvorlage (A4, Seitenzahlen, Courier New, 30 Zeilen à maximal 60 Anschläge) ist dabei und kann manuell geladen werden.
 
 
-yW2OO bereinigt die von yWriter5 erzeugte Datei "Exported Project.html" für OpenOffice Writer (V 3.x and 4.x). Die Software
+yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für OpenOffice Writer (V 3.x and 4.x). Die Software
 * entfernt etliche hinderliche Tabellen und Schriftartangaben. 
-* formatiert Kapitelüberschriften als "Überschrift 2".
-* formatiert Szenenüberschriften als "Überschrift 4".
-* formatiert jeden erste Absatz in Kapitel oder Szene als "Textkörper".
-* formatiert alle anderen Absätze als "Textkörper Einzug".
-* wandelt direkte Formatierung ("kursiv", "fett") in Zeichenformate um ("Betont", "Stark betont").
-* wandelt Geviertstriche in Halbgeviertstriche um, falls Leerzeichen angrenzen ("europäische" Gedankenstriche).
+* formatiert Kapitelüberschriften als `Überschrift 2`.
+* formatiert Szenenüberschriften als `Überschrift 4`.
+* formatiert jeden erste Absatz in Kapitel oder Szene als `Textkörper`.
+* formatiert alle anderen Absätze als `Textkörper Einzug`.
+* wandelt direkte Formatierung (`kursiv`, `fett`) in Zeichenformate um (`Betont`, `Stark betont`).
+* wandelt Geviertstriche in Halbgeviertstriche um, falls Leerzeichen angrenzen (`europäische` Gedankenstriche).
 * wandelt Leerzeichen vor Gedankenstrichen und Auslassungspunkten in feste (nicht trennbare) Leerzeichen um.
 * entfernt Leerzeilen innerhalb von Szenen.
-* speichert das Dokument als "ODT" ab.
+* speichert das Dokument als `ODT` ab.
 
 
 ## Systemanforderungen

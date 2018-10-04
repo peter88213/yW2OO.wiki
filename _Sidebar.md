@@ -1,7 +1,7 @@
-__[[Deutsch|Deutsch]]__
+__[[Deutsche Homepage|Deutsch]]__
 * [[Herunterladen|Herunterladen]]
 
 
-__[[English|Home]]__
+__[[English Homepage|Home]]__
 * [[Download|Download]]
 
