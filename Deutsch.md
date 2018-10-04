@@ -40,6 +40,10 @@ yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für Ope
 
 [[Hier geht's zur deutschen Download-Seite|Herunterladen]]
 
+## Und in Zukunft ...
+
+Ich habe noch einige ideen für yW2OO: [Projektbereich](https://github.com/peter88213/yW2OO/projects).
+
 ## Freie Software
 
 yW2OO ist [freie Software](https://www.gnu.org/philosophy/free-sw.html). 
