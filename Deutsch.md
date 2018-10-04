@@ -5,7 +5,7 @@ HTML-Exportdatei von yWriter in ein sauberes OpenOffice Writer-Dokument umwandel
 
 ## Allgemein
 
-[yWriter5](http://www.spacejock.com/yWriter5.html) ist ein kostenloses Schreibprogramm vom australischen Autor und Programmierer Simon Haynes. yWriter ist sehr hilfreich beim Strukturieren und Verfassen von Romanen, aber es ist nicht dafür gedacht, Text typographisch in Form zu bringen. Zur Formatierung durch ein mächtiges Office-Programm sollte er exportiert werden. Je nach Anspruch des Benutzers sind dazu mehrere Zwischenschritte nötig. yW2OO automatisiert diese Schritte weitgehend für OpenOffice Writer, so dass nur noch wenig Handarbeit übrig bleibt, um ein sauberes und hübsches OpenOffice-Dokument zu erhalten.
+[yWriter5](http://www.spacejock.com/yWriter5.html) ist ein kostenloses Schreibprogramm vom australischen Autor und Programmierer Simon Haynes. yWriter ist sehr hilfreich beim Strukturieren und Verfassen von Romanen, aber es ist nicht dafür gedacht, Text typographisch in Form zu bringen. Zur Formatierung durch ein mächtiges Office-Programm sollte er exportiert werden. Je nach Anspruch des Benutzers sind dazu mehrere Zwischenschritte nötig. yW2OO automatisiert diese Schritte weitgehend für [OpenOffice](http://www.openoffice.org) Writer, so dass nur noch wenig Handarbeit übrig bleibt, um ein sauberes und hübsches OpenOffice-Dokument zu erhalten.
 
 
 ## Merkmale
@@ -25,7 +25,7 @@ yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für Ope
 * wandelt Geviertstriche in Halbgeviertstriche um, falls Leerzeichen angrenzen ("europäische" Gedankenstriche).
 * wandelt Leerzeichen vor Gedankenstrichen und Auslassungspunkten in feste (nicht trennbare) Leerzeichen um.
 * entfernt Leerzeilen innerhalb von Szenen.
-* speichert das Dokument als `ODT` ab.
+* speichert das Dokument als `.ODT` ab.
 
 
 ## Systemanforderungen
