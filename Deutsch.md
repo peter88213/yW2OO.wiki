@@ -2,7 +2,6 @@
 
 HTML-Export von yWriter in ein sauberes OpenOffice Writer-Dokument wandeln, um Dokument- und Formatvorlagen anwenden zu können.
 
-[Version 1.0.0 herunterladen](https://github.com/peter88213/yW2OO/releases/download/v1.0.0/yW2OOv1.0.0.exe)
 
 ## Allgemein
 
@@ -36,6 +35,10 @@ yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für Ope
 * __OpenOffice.org 3.x oder Apache OpenOffice 4.x__ (nur deutsche oder englische Installation)
 * __Java__ (OpenOffice benötigt es, um Makros auszuführen)
 
+
+## Herunterladen
+
+[[Hier geht's zur deutschen Download-Seite|Herunterladen]]
 
 ## Freie Software
 
