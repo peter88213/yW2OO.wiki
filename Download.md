@@ -28,7 +28,7 @@ The yW2OO Software comes as a self-extracting zipfile containing:
 
 2. You will be asked if the Template shall be deleted. If you want to keep it, answer "N".
 
-3. Now run OpenOffice and call the Extension Manager. Remove the extension `yW2OO2`.
+3. Now run OpenOffice and call the Extension Manager. Remove the extension `yW2OO`.
 
 
 ## Usage

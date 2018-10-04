@@ -30,7 +30,7 @@ Die yW2OO Software kommt als ZIP-Archiv und umfasst:
 
 2. Sie werden gefragt, ob die Dokumentvorlage gelöscht werden soll. Falls Sie sie behalten wollen, antworten Sie "N".
 
-3. Starten Sie nun OpenOffice und rufen Sie den Extension Manager auf. Entfernen Sie die Erweiterung `yW2OO2`.
+3. Starten Sie nun OpenOffice und rufen Sie den Extension Manager auf. Entfernen Sie die Erweiterung `yW2OO`.
 
 
 ## Benutzung
