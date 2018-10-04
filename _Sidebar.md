@@ -1,3 +1,3 @@
-[[English|English]]
+[[English|Home]]
 
 [[Deutsch|Deutsch]]
