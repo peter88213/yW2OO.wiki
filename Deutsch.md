@@ -23,7 +23,7 @@ yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für Ope
 * formatiert jeden erste Absatz in Kapitel oder Szene als `Textkörper`.
 * formatiert alle anderen Absätze als `Textkörper Einzug`.
 * wandelt direkte Formatierung (`kursiv`, `fett`) in Zeichenformate um (`Betont`, `Stark betont`).
-* wandelt Geviertstriche in Halbgeviertstriche um, falls Leerzeichen angrenzen (`europäische` Gedankenstriche).
+* wandelt Geviertstriche in Halbgeviertstriche um, falls Leerzeichen angrenzen ("europäische" Gedankenstriche).
 * wandelt Leerzeichen vor Gedankenstrichen und Auslassungspunkten in feste (nicht trennbare) Leerzeichen um.
 * entfernt Leerzeilen innerhalb von Szenen.
 * speichert das Dokument als `ODT` ab.
