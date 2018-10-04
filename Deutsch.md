@@ -1,6 +1,6 @@
 # yW2OO (yWriter to OpenOffice converter)
 
-HTML-Export von yWriter in ein sauberes OpenOffice Writer-Dokument wandeln, um Dokument- und Formatvorlagen anwenden zu können.
+HTML-Exportdatei von yWriter in ein sauberes OpenOffice Writer-Dokument umwandeln, um Dokument- und Formatvorlagen anwenden zu können.
 
 
 ## Allgemein

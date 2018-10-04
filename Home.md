@@ -1,6 +1,6 @@
 # yW2OO (yWriter to OpenOffice converter)
 
-Convert yWriter's HTML export into a neat OpenOffice Writer document, ready to apply templates and styles.
+Convert yWriter's HTML export file into a neat OpenOffice Writer document, ready to apply templates and styles.
 
 
 ## General
