@@ -6,6 +6,7 @@
 The yW2OO Software comes as a self-extracting zipfile containing:
 * `README.txt`: Short description of the software package (English language).
 * `Install.bat`: Installation file to put everything at the right place.
+* `Uninstall.bat`: De-installation file to remove yW2OO from your computer.
 * `yW2OO.py`: A script to be executed automatically before opening the HTML file in OpenOffice Writer.
 * `yW2OO.oxt`: OpenOffice extension containing a required macro library.
 * `Manuscript_en-US.ott`: English document template for optional use.
