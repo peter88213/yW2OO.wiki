@@ -1,24 +1,22 @@
 ## Link
 
-[Version 1.2.0 herunterladen](https://github.com/peter88213/yW2OO/releases/download/v1.2.0/yW2OOv1.2.0.zip)
+[Version 1.3.0 herunterladen](https://github.com/peter88213/yW2OO/releases/download/v1.3.0/yW2OOv1.3.0.zip)
 
 ## Das bekommen Sie
 
 Die yW2OO Software kommt als ZIP-Archiv und umfasst:
-* `README.txt`: Kurzbeschreibung des Softwarepakets in englischer Sprache.
 * `LIESMICH.txt`: Kurzbeschreibung des Softwarepakets in deutscher Sprache.
 * `Install.bat`: Installationsdatei, die alles an den richtigen Ort bringt.
 * `Uninstall.bat`: Deinstallationsdatei.
 * `yW2OO.py`: Ein Skript, das automatisch abläuft, bevor die HTML-Datei in OpenOffice Writer geöffnet wird.
 * `yW2OO.oxt`: OpenOffice-Erweiterung mit einer benötigten Makrobibliothek.
-* `Manuscript_en-US.ott`: Amerikanische Dokumentvorlage zur freien Verwendung.
 * `Manuscript_de-DE.ott`: Deutsche Dokumentvorlage zur freien Verwendung.
 * `LICENSE.txt`: Informationen zur Lizensierung dieses Softwarepakets.
 
 
 ## So installieren Sie yW2OO
 
-1. Entpacken Sie das Archiv `yW2OOv1.2.0.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
+1. Entpacken Sie das Archiv `yW2OO_de-DEv1.3.0.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
 
 2. Öffnen Sie den Ordner `yW2OO_Installation_files` und führen Sie `Install.bat` aus (Doppelklick). Dadurch werden alle Programmdateien an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
 
@@ -29,7 +27,7 @@ Die yW2OO Software kommt als ZIP-Archiv und umfasst:
 
 1. Öffnen Sie den Ordner `yW2OO_Installation_files` und führen Sie `Uninstall.bat` aus (Doppelklick).
 
-2. Sie werden für jede Dokumentvorlage gefragt, ob sie gelöscht werden soll. Falls Sie eine behalten wollen, antworten Sie "N".
+2. Sie werden gefragt, ob die Dokumentvorlage gelöscht werden soll. Falls Sie sie behalten wollen, antworten Sie "N".
 
 3. Sie können die Kopien von `writer.bat` in ihren yWriter-Exportordnern nun von Hand löschen.
 
