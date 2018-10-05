@@ -1,6 +1,6 @@
 ## Link
 
-[Version 1.2.0 herunterladen](https://github.com/peter88213/yW2OO/releases/download/v1.2.0/yW2OOv1.1.0.zip)
+[Version 1.2.0 herunterladen](https://github.com/peter88213/yW2OO/releases/download/v1.2.0/yW2OOv1.2.0.zip)
 
 ## Das bekommen Sie
 
