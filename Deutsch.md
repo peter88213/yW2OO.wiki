@@ -10,9 +10,10 @@ HTML-Exportdatei von yWriter in ein sauberes OpenOffice Writer-Dokument umwandel
 
 ## Merkmale
 
-* Automatische Installation: Entpacken Sie die Installationsdateien irgendwo in Ihrem Benutzerbereich und starten Sie `install.bat`.
+* Automatische Installation: Entpacken Sie die Installationsdateien irgendwo in Ihrem Benutzerbereich und starten Sie `Install.bat`.
 * Leicht zu benutzen: Kopieren Sie einfach `writer.bat` in Ihren yWriter Export-Ordner und führen Sie sie dort aus.
-* Eine Dokumentvorlage (A4, Seitenzahlen, Courier New, 30 Zeilen à maximal 60 Anschläge) ist dabei und kann manuell geladen werden.
+* Dokumentvorlagen (ähnlich der [Normseite](https://de.wikipedia.org/wiki/Normseite)) sind dabei und können manuell geladen werden.
+* Automatische Deinstallation: Starten Sie einfach `Deinstall.bat`. Dokumentvorlagen bleiben auf Wunsch erhalten.
 
 
 yW2OO bereinigt die von yWriter5 erzeugte Datei `Exported Project.html` für OpenOffice Writer (V 3.x and 4.x). Die Software
