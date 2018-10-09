@@ -17,14 +17,14 @@ The yW2OO Software comes as a self-extracting zipfile containing:
 
 1. Unzip `yW2OO_en-USv1.3.0.zip` within your user profile (e.g. to `My documents`).
 
-2. Move into the `yW2OO_Installation_files` folder and run `Install.bat` (double click). This will copy all needed files to the right place and install the office extension Manager.
+2. Move into the `yW2OO_en-USv1.3.0` folder and run `Install.bat` (double click). This will copy all needed files to the right place and install the office extension Manager.
 
 3. Now you should see a newly generated file `writer.bat`. Copy this file into the `Export` subfolder of your yWriter project (_Do not move!_ -- you might need a copy for every yWriter project).
 
 
 ## How to deinstall
 
-1. Move into the `yW2OO_Installation_files` folder and run `Uninstall.bat` (double click). 
+1. Move into the `yW2OO_en-USv1.3.0` folder and run `Uninstall.bat` (double click). 
 
 2. You will be asked if you want to delete the document template. If you want to keep it, answer "N".
 

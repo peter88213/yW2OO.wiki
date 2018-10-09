@@ -18,14 +18,14 @@ Die yW2OO Software kommt als ZIP-Archiv und umfasst:
 
 1. Entpacken Sie das Archiv `yW2OO_de-DEv1.3.0.zip` irgendwo in Ihrem Benutzerbereich (z.B. `Dokumente`).  
 
-2. Öffnen Sie den Ordner `yW2OO_Installation_files` und führen Sie `Install.bat` aus (Doppelklick). Dadurch werden alle Programmdateien an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
+2. Öffnen Sie den Ordner `yW2OO_de-DEv1.3.0` und führen Sie `Install.bat` aus (Doppelklick). Dadurch werden alle Programmdateien an den richtigen Ort kopiert und es wird die Office-Erweiterung installiert.
 
 3. Nun sollten Sie die neu erzeugte Datei `writer.bat` sehen. Kopieren Sie diese Datei in den `Export`-Unterordner Ihres yWriter-Projekts (_Nicht verschieben!_ -- Sie brauchen je eine Kopie von "witer.bat" für jedes einzelne yWriter-Projekt).
 
 
 ## So deinstallieren Sie yW2OO
 
-1. Öffnen Sie den Ordner `yW2OO_Installation_files` und führen Sie `Uninstall.bat` aus (Doppelklick).
+1. Öffnen Sie den Ordner `yW2OO_de-DEv1.3.0` und führen Sie `Uninstall.bat` aus (Doppelklick).
 
 2. Sie werden gefragt, ob die Dokumentvorlage gelöscht werden soll. Falls Sie sie behalten wollen, antworten Sie "N".
 
